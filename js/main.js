@@ -70,6 +70,7 @@ try { if (!sessionStorage.getItem("mt_land")) sessionStorage.setItem("mt_land", 
     const chat = link + "?text=" + encodeURIComponent("Hello Meritline Tax, I have a question about: " + topic);
     [["waFloat"], ["mWa"]].forEach(([id]) => { const w = $(id); if (w) { w.href = chat; w.hidden = false; } });
   }
+  const mm = $("mMail"); if (mm && SETTINGS.email) mm.href = "mailto:" + SETTINGS.email;
   const yr = $("yr"); if (yr) yr.textContent = new Date().getFullYear();
 })();
 
@@ -777,8 +778,8 @@ const nb = s => String(s).replace(/Pro Forma 1120/g, "Pro\u00a0Forma\u00a01120")
 (function () {
   const bar = $("mBar"); if (!bar) return;
   const hero = document.querySelector(".hero, .page-hero"), ctas = document.querySelector(".hero-ctas"), onForm = !!$("quote");
-  /* Show WhatsApp and the quote button at once, except while the page's own hero buttons are on screen
-     (so the same button is never shown twice) and at the top of the page that holds the quote form. */
+  /* Show the email and WhatsApp buttons, except while the page's own hero buttons are on screen
+     and at the top of the page that holds the quote form. */
   const upd = () => {
     let show = true;
     if (onForm) show = !hero || window.scrollY > hero.offsetHeight - 160;
