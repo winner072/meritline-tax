@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "a4a75e4aeccf671e",
+  "slug": "form-5472-vs-form-1040-nr",
+  "title": "Form 5472 vs Form 1040-NR: Which One Does a Foreign LLC Owner Actually File?",
+  "seoTitle": "Form 5472 vs Form 1040-NR: Which Does a Foreign Owner File?",
+  "description": "Form 5472 is for your LLC. Form 1040-NR is your personal return. Learn which one a foreign owner of a U.S. LLC files, and when you may need both.",
+  "topic": "topic-form-5472",
+  "region": "",
+  "card": {
+    "category": "Form 5472",
+    "thumb": "Two forms",
+    "summary": "Form 5472 is for your LLC and Form 1040-NR is for you. Learn the difference and which one you may need."
+  },
+  "lead": {
+    "answer": "Mixing them up is one of the costly mistakes a foreign owner can make, because a missed Form 5472 carries a penalty of $25,000 per form, per year. This guide shows the difference in plain words, three questions to test whether you need Form 1040-NR, and what to prepare before April 15.",
+    "text": "Mixing them up is one of the costly mistakes a foreign owner can make, because a missed Form 5472 carries a penalty of $25,000 per form, per year. This guide shows the difference in plain words, three questions to test whether you need Form 1040-NR, and what to prepare before April 15."
+  },
+  "keyPoints": [
+    {
+      "bold": "Two forms, two filers.",
+      "text": "Form 5472 is filed by the LLC. Form 1040-NR is filed by you."
+    },
+    {
+      "bold": "Neither replaces the other.",
+      "text": "Filing one does not satisfy the other."
+    },
+    {
+      "bold": "Where your income comes from matters.",
+      "text": "U.S. business income is treated differently from services you perform abroad."
+    },
+    {
+      "bold": "A quiet LLC still files.",
+      "text": "Reportable transactions, such as your first contribution, can require Form 5472 even with no income."
+    },
+    {
+      "bold": "Check the IRS instructions.",
+      "text": "Rules and due dates can differ, so confirm yours before you file."
+    }
+  ],
+  "bodyHtml": "<p>A foreign owner of a U.S. LLC often hears two form numbers in the same week. One person says you must file Form 5472. Another says you need Form 1040-NR. They are different forms for different filers, and mixing them up can be expensive.</p>\n\n<h2 id=\"the-simple-difference\">The simple difference</h2>\n<p>Form 5472 is filed by your LLC. Form 1040-NR is filed by you, as a person. Form 5472 reports what moved between you and your LLC. Form 1040-NR reports your own U.S. income and calculates your own U.S. tax. Filing one never replaces the other.</p>\n\n<h2 id=\"why-the-two-forms-get-mixed-up\">Why the two forms get mixed up</h2>\n<p>For income tax, a single-member LLC is usually ignored, so its income flows to you. For reporting, the IRS still wants the LLC to file Form 5472. Both rules apply at the same time, and that is the source of the confusion.</p>\n\n<h2 id=\"what-form-5472-does\">What Form 5472 does</h2>\n<p>For reporting purposes, the IRS treats a U.S. LLC with one foreign owner like a U.S. corporation owned by a foreign person. That is why Form 5472 is filed together with a pro forma Form 1120, which is a short cover return.</p>\n<p>The form lists money and property moving between you and the LLC. Typical items are your first contribution, loans, and personal expenses you paid for the LLC. It reports transactions. It does not normally calculate a tax.</p>\n<p>The penalty for missing it is $25,000 per form, per year. A foreign-owned LLC files by fax or mail, not online. The due date is April 15 for a calendar-year LLC, and Form 7004 extends it to October 15.</p>\n<p>To see the form line by line, read the full walkthrough: our <a href=\"form-5472-explained.html\">Form 5472 Instructions Explained: The Complete Guide for Foreign Owners of U.S. LLCs</a></p>\n\n<h2 id=\"what-form-1040-nr-does\">What Form 1040-NR does</h2>\n<p>Form 1040-NR is the U.S. income tax return for a nonresident individual. It is separate from the LLC's filing, it can have a different due date, and it needs your personal tax number.</p>\n<p>The key question is where your income comes from. Income from a U.S. trade or business is taxed in the U.S. Income from services you perform outside the U.S. for clients abroad is often treated as foreign income, with no U.S. tax and no Form 1040-NR. Often is not always, so the facts matter.</p>\n<p>If you need Form 1040-NR and you have no U.S. tax number, you may need an ITIN first.</p>\n\n<h2 id=\"do-you-need-form-1040-nr-ask-these-three-questions\">Do you need Form 1040-NR? Ask these three questions</h2>\n<ol class=\"steps-list\">\n  <li><div>Do you or your LLC have a U.S. office, employees or inventory? Do you perform work or services while physically in the United States? Does the LLC earn U.S. income that is not fully taxed through withholding?</div></li>\n  <li><div>A yes to any of them is a reason to speak to a qualified preparer before April 15. A no to all three often points to Form 5472 only, but it is not a guarantee.</div></li>\n  <li><div>For the wider picture of how these LLCs are taxed, read: our <a href=\"foreign-owned-llc-taxes.html\">Foreign-Owned LLC Taxes: The Complete Guide for Non-U.S. Owners</a></div></li>\n</ol>\n\n<h2 id=\"three-owners-three-outcomes\">Three owners, three outcomes</h2>\n<ul>\n  <li>These examples show how it often works. They are general, not advice for your case.</li>\n  <li>A consultant living abroad with foreign clients and no U.S. presence often files Form 5472 with the pro forma 1120 and no Form 1040-NR. An online seller with U.S. customers and a U.S. warehouse may have U.S. business income, so the owner may need Form 1040-NR as well.</li>\n  <li>An owner who travels to the U.S. to serve clients may have U.S. income from that work, so both forms may be needed.</li>\n</ul>\n\n<h2 id=\"the-three-mistakes-we-see-most\">The three mistakes we see most</h2>\n<ol class=\"steps-list\">\n  <li><div>Believing that filing Form 5472 means the tax work is done. Believing that no income means no filing. A first short tax year still needs a return if there are reportable transactions, such as your first contribution. Filing the wrong return type. An LLC with two owners is usually taxed as a partnership and files Form 1065, not the pro forma Form 1120.</div></li>\n  <li><div>If your LLC earned nothing, this guide still applies to you: <a href=\"form-5472-no-income.html\">Form 5472 With No Income: Do You Still Need to File?</a></div></li>\n  <li><div>To compare the two return types, read: our <a href=\"form-1120-vs-form-1065.html\">Form 1120 vs. Form 1065: Which Tax Return Does Your U.S. Business File?</a></div></li>\n</ol>\n\n<h2 id=\"what-to-do-before-april-15\">What to do before April 15</h2>\n<ol class=\"steps-list\">\n  <li><div>Collect your EIN letter, Articles of Organization, and bank or Wise statements.</div></li>\n  <li><div>List every amount you paid personally for the LLC. Write down where your clients are and where you perform the work.</div></li>\n  <li><div>Check the due dates in the current IRS instructions.</div></li>\n  <li><div>Plan your dates with: our <a href=\"form-5472-deadline-2026-2027.html\">Form 5472 Deadline 2026 and 2027: IRS Due Dates for Foreign-Owned LLCs</a></div></li>\n</ol>\n\n<h2 id=\"how-meritline-tax-services-can-help\">How Meritline Tax Services can help</h2>\n<p>We prepare Form 5472 with the pro forma 1120 from $200 for an LLC with no business activity, and from $250 with activity. Every job starts with a free 20-minute call and a fixed written quote. This guide is general information, not tax advice for your case. Always check the current IRS instructions.</p>",
+  "faq": [
+    {
+      "q": "Do I need Form 1040-NR if I only file Form 5472?",
+      "a": "Not always. Form 5472 is the LLC's report. Form 1040-NR is needed when you have U.S. income that must be reported on a personal return. Check your facts and the current IRS instructions."
+    },
+    {
+      "q": "Does filing Form 1040-NR replace Form 5472?",
+      "a": "No. The LLC's Form 5472 and pro forma 1120 are still due, even when you file a personal return."
+    },
+    {
+      "q": "What is the penalty for missing Form 5472?",
+      "a": "The penalty is $25,000 per form, per year. You may be able to ask the IRS to remove it by showing reasonable cause, but this is not guaranteed."
+    },
+    {
+      "q": "How does a foreign-owned LLC file Form 5472?",
+      "a": "It is filed by fax or mail, together with a pro forma Form 1120. The due date is April 15 for a calendar-year LLC, and Form 7004 extends it to October 15."
+    },
+    {
+      "q": "Do I need an ITIN?",
+      "a": "You may need one to file Form 1040-NR. Form 5472 is filed using your LLC's EIN. Check the current IRS instructions for your case."
+    }
+  ],
+  "rulesAsOf": "2026-12-09",
+  "published": "2026-12-09",
+  "modified": "2026-12-09",
+  "images": []
+}
