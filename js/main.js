@@ -580,6 +580,18 @@ const nb = s => String(s).replace(/Pro Forma 1120/g, "Pro\u00a0Forma\u00a01120")
   b.addEventListener("click", () => { m.hidden = !m.hidden; b.textContent = m.hidden ? b.dataset.more : "Show fewer questions"; });
 })();
 
+/* ---------- Home: "See more services" ---------- */
+(function () {
+  const b = $("feesToggle"); if (!b) return;
+  const rows = document.querySelectorAll(".fees .fee-more");
+  b.addEventListener("click", () => {
+    const open = b.getAttribute("aria-expanded") !== "true";
+    rows.forEach(r => { r.hidden = !open; });
+    b.setAttribute("aria-expanded", open);
+    b.textContent = open ? "See fewer services" : "See more services";
+  });
+})();
+
 /* ---------- Leave a review ---------- */
 (function () {
   const open = $("reviewOpen"), form = $("reviewForm"), msg = $("reviewMsg"); if (!form) return;
