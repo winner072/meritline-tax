@@ -88,6 +88,15 @@ table{font-variant-numeric:tabular-nums lining-nums}
 .sub a[aria-current="page"]{font-weight:800;text-decoration:underline;text-decoration-color:var(--blue);text-decoration-thickness:3px;text-underline-offset:.3em}
 .sub-label{margin-top:6px;padding:12px 18px 4px;border-top:1px solid var(--line);font-size:14px;font-weight:700;color:var(--ink-2)}
 .top-contact{display:none}
+/* Keep each menu item and the quote button on one line on smaller laptops */
+@media (min-width:901px){
+  .nav-links > li > a,.sub-toggle,.nav .btn{white-space:nowrap}
+}
+@media (min-width:901px) and (max-width:1080px){
+  .nav{gap:12px}
+  .nav-links > li > a,.sub-toggle{padding:10px 8px}
+  .nav .btn{padding:9px 12px}
+}
 @media (min-width:901px){
   .site-header{top:-37px}
   .top-contact{display:block;background:var(--paper-2);border-bottom:1px solid var(--line);font-size:15px;line-height:1.2}
