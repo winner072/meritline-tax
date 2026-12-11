@@ -21,8 +21,8 @@ const SETTINGS = {
   ],
   linkedin: "https://www.linkedin.com/in/mmesoma-winner-516109437/",       // your LinkedIn page link, e.g. "https://www.linkedin.com/company/meritline-tax"
   reviewUrl: "",      // your Trustpilot (or other) review page link
-  reviews: [          // real client reviews only, with permission. Only text and name are required; place (country), rating (1-5), date ("YYYY-MM-DD"), service and tag are optional.
-    // { text: "Meritline filed three years of Form 5472 for my LLC quickly.", name: "Adaeze", place: "Nigeria", rating: 5, date: "2026-11-20", service: "Late filings (3 years)", tag: "Transparent pricing" }
+  reviews: [          // real client reviews only, with permission. Only text and name are required; title, rating (1-5) and date ("YYYY-MM-DD") are optional. The country is never shown.
+    { title: "Tax services", text: "I had an excellent experience with Mmesoma Winner and Meritline Tax Services. As a non-resident, I wasn't aware of my Wyoming LLC tax filing obligations and had missed the deadline. He and his team explained everything in detail, helped me prepare a late-filing statement to the IRS, and have continued to follow up with me. I highly recommend them for reliable U.S. tax services!", name: "Olivia Mae", rating: 5, date: "2026-12-04" }
   ]
 };
 /* ===================================================================== */
@@ -47,9 +47,12 @@ try { if (!sessionStorage.getItem("mt_land")) sessionStorage.setItem("mt_land", 
     const R = SETTINGS.reviews, stars = n => [1, 2, 3, 4, 5].map(i => `<i class="st${i <= n ? " on" : ""}"></i>`).join("");
     const day = d => { const x = new Date(d + "T00:00:00"); return isNaN(x) ? "" : x.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }); };
     const rated = R.filter(r => typeof r.rating === "number" && r.rating > 0), avg = rated.length ? rated.reduce((s, r) => s + r.rating, 0) / rated.length : 0;
-    $("reviewList").innerHTML = R.map(r => `<figure class="review"><div class="rv-top"><span class="rv-av" aria-hidden="true">${esc((r.name || "?").charAt(0).toUpperCase())}</span><figcaption><b>${esc(r.name || "")}</b>${r.place ? `<span>${esc(r.place)}</span>` : ""}</figcaption>${r.date ? `<time class="rv-date" datetime="${esc(r.date)}">${esc(day(r.date))}</time>` : ""}</div><p class="rv-stars">${typeof r.rating === "number" && r.rating > 0 ? `<span aria-hidden="true">${stars(r.rating)}</span><span class="rv-score">${r.rating} out of 5</span>` : ""}${r.tag ? `<span class="rv-tag">${esc(r.tag)}</span>` : ""}</p>${r.service ? `<p class="rv-service">Service: ${esc(r.service)}</p>` : ""}<blockquote class="${r.text.length > 280 ? "rv-long" : ""}">“${esc(r.text)}”</blockquote>${r.text.length > 280 ? `<button type="button" class="rv-more">Read more</button>` : ""}</figure>`).join("");
+    const ini = n => String(n || "?").trim().split(/\s+/).slice(0, 2).map(w => w.charAt(0).toUpperCase()).join("");
+    const long = r => R.length > 1 && r.text.length > 420;
+    $("reviewList").innerHTML = R.map(r => `<figure class="review">${typeof r.rating === "number" && r.rating > 0 ? `<p class="rv-stars"><span aria-hidden="true">${stars(r.rating)}</span><span class="sr-only">Rated ${r.rating} out of 5</span></p>` : ""}${r.title ? `<p class="rv-title">${esc(r.title)}</p>` : ""}<blockquote class="${long(r) ? "rv-long" : ""}">“${esc(r.text)}”</blockquote>${long(r) ? `<button type="button" class="rv-more">Read more</button>` : ""}<div class="rv-by"><span class="rv-av" aria-hidden="true">${esc(ini(r.name))}</span><figcaption><b>${esc(r.name || "")}</b>${r.date ? `<time datetime="${esc(r.date)}">${esc(day(r.date))}</time>` : ""}</figcaption></div></figure>`).join("");
     $("reviewList").querySelectorAll(".rv-more").forEach(b => b.addEventListener("click", () => { const q = b.previousElementSibling, open = q.classList.toggle("rv-open"); b.textContent = open ? "Show less" : "Read more"; }));
-    const sum = $("reviewSum"); if (sum && rated.length) { sum.textContent = `${avg.toFixed(1)} out of 5 from ${rated.length} client review${rated.length > 1 ? "s" : ""}`; sum.hidden = false; }
+    if (R.length === 1) { rv.classList.add("rv-one"); const h = rv.querySelector(".sec-head h2"); if (h) h.textContent = "From a client"; }
+    const sum = $("reviewSum"); if (sum && rated.length >= 3) { sum.textContent = `${avg.toFixed(1)} out of 5 from ${rated.length} client review${rated.length > 1 ? "s" : ""}`; sum.hidden = false; }
     const all = $("reviewAll"); if (all && SETTINGS.reviewUrl) { all.href = SETTINGS.reviewUrl; all.hidden = false; }
     rv.hidden = false;
   }
