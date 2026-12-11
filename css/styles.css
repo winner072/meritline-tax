@@ -658,8 +658,15 @@ p:has(> .btn ~ .btn){display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 
 /* ---------- Reviews (hidden until real reviews exist) ---------- */
 .review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
-.review{margin:0;display:grid;gap:12px;align-content:start;padding-top:16px;border-top:2px solid var(--ink)}
-.review blockquote{margin:0;font-size:18px;line-height:1.6}
+.review{margin:0;display:grid;gap:12px;align-content:start;padding:22px 26px 20px;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--ink)}
+.review blockquote{margin:0;font-size:18px;line-height:1.65}
+.rv-title{margin:0;font-size:19px;font-weight:700}
+.rv-by{display:flex;align-items:center;gap:12px;margin-top:6px;padding-top:14px;border-top:1px solid var(--line)}
+.rv-by time{font-size:14px;color:var(--ink-2)}
+.rv-by .rv-av{border-radius:50%;background:var(--wash);color:var(--blue-ink);font-size:15px;font-weight:700}
+#reviews.rv-one .review-grid{grid-template-columns:minmax(0,760px)}
+#reviews.rv-one .sec-head h2{font-size:16px;font-weight:700;color:var(--ink-2)}
+@media (max-width:600px){.review{padding:18px 18px 16px}.review blockquote{font-size:17px}}
 .review blockquote.rv-long{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
 .review blockquote.rv-long.rv-open{display:block}
 .review figcaption{display:grid;font-size:15px}
@@ -669,7 +676,7 @@ p:has(> .btn ~ .btn){display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .rv-date,.rv-score{font-size:14px;color:var(--ink-2);white-space:nowrap}
 .rv-stars{margin:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .rv-stars .st{display:inline-block;width:18px;height:18px;background:#C3CAD4;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z'/%3E%3C/svg%3E") center/18px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z'/%3E%3C/svg%3E") center/18px no-repeat}
-.rv-stars .st.on{background:var(--ink)}
+.rv-stars .st.on{background:var(--blue)}
 .rv-stars > span:first-child{display:inline-flex;gap:2px}
 .rv-tag{font-size:13px;letter-spacing:0;font-weight:700;padding:2px 8px;border-radius:3px;background:var(--paper-2);color:var(--ink)}
 .rv-service{margin:0;font-size:14px;font-weight:700}
