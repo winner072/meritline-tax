@@ -346,34 +346,40 @@ section{padding-block:72px}
 .remind-row input:focus{outline:3px solid #8DB4F5;outline-offset:2px}
 .remind-row .btn{flex:none}
 .rm-msg{margin-top:10px!important;font-size:15px;color:#DDE3EC}
-.foot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"brand brand contact" "services company tools";gap:40px 48px;padding-bottom:32px;border-bottom:1px solid var(--band-line)}
-.foot-grid > div:nth-child(1){grid-area:brand}
-.foot-grid > div:nth-child(2){grid-area:services}
-.foot-grid > div:nth-child(3){grid-area:company}
-.foot-grid > div:nth-child(4){grid-area:tools}
-.foot-grid > div:nth-child(5){grid-area:contact}
-.foot-grid > div:nth-child(1) p{max-width:52ch}
-.foot-grid h3,.foot-grid h4{color:#fff;font-size:16px;font-weight:700;margin:0 0 14px}
-.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-/* Link groups: heading on its own line, links in two columns. The left column fills first, 3 links at most per column. */
-.foot-grid ul.foot-cols{grid-auto-flow:column;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,auto);column-gap:24px;align-content:start}
-.foot-grid ul.foot-cols:not(:has(> li:nth-child(5))){grid-template-rows:repeat(2,auto)}
-.foot-grid ul.foot-cols:not(:has(> li:nth-child(3))){grid-template-rows:auto}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:40px 48px;padding-bottom:36px;border-bottom:1px solid var(--band-line)}
+.foot-grid h3,.foot-grid h4{color:#fff;font-size:16px;font-weight:700;margin:6px 0 18px}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;align-content:start}
 .foot-grid p{font-size:15px;line-height:1.55}
+.foot-main > p:not(.foot-brand){max-width:44ch;margin:0 0 22px}
 .foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:14px;color:#fff;font-size:20px;font-weight:800;letter-spacing:-0.01em}
 .foot-brand img{width:30px;height:30px}
 .foot-grid .foot-brand{font-size:20px}
 .foot-grid a{overflow-wrap:anywhere}
 .foot-logo{width:200px;margin-bottom:12px}
-.foot-entity{margin-top:14px;font-size:15px;line-height:1.55;color:var(--band-muted)}
-.foot-entity b{color:#fff;font-weight:600}
-.foot-hours{font-size:15px}
-.legal{padding-top:24px;display:grid;gap:10px;font-size:14px;max-width:880px}
-.legal-links{display:flex;flex-wrap:wrap;gap:8px 20px}
+.foot-contact{display:grid;gap:12px;max-width:390px}
+.site-footer a.fc-btn{display:flex;align-items:center;gap:14px;padding:13px 18px;border-radius:6px;text-decoration:none;transition:background-color .15s}
+.fc-btn svg{width:28px;height:28px;flex:none}
+.fc-btn span{display:grid;gap:2px;min-width:0;line-height:1.25}
+.fc-btn small{font-size:13px;font-weight:600}
+.fc-btn b{font-size:17px;font-weight:700;overflow-wrap:anywhere}
+.site-footer a.fc-wa{background:var(--wa);color:#fff}
+.site-footer a.fc-wa:hover{background:var(--wa-hover);color:#fff}
+.fc-wa small{color:#D9F4E4}
+.site-footer a.fc-mail{background:#fff;color:var(--ink)}
+.site-footer a.fc-mail:hover{background:#E6ECF5;color:var(--ink)}
+.fc-mail svg{color:var(--blue)}
+.fc-mail small{color:var(--ink-2)}
+.foot-grid ul.foot-meta{margin-top:20px;gap:12px;font-size:15px;max-width:390px}
+.foot-meta li{display:flex;gap:10px;align-items:flex-start;line-height:1.5}
+.foot-meta svg{width:18px;height:18px;flex:none;margin-top:2px;color:#8FA0B8}
+.foot-meta b{color:#fff;font-weight:600}
+.legal{padding-top:24px;display:grid;gap:10px;font-size:14px}
+.legal-links{display:flex;flex-wrap:wrap;gap:8px 24px}
+.legal-links > span{margin-right:auto}
 .legal a{color:var(--band-muted);text-decoration:underline}
-@media (max-width:960px){.foot-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"brand brand" "services company" "tools contact";gap:36px 32px}}
+@media (max-width:1020px){.foot-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 32px}.foot-main{grid-column:1/-1}}
 @media (max-width:800px){.remind{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:600px){.foot-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"brand" "services" "company" "tools" "contact";gap:30px}.site-footer{padding-block:44px 28px}}
+@media (max-width:600px){.foot-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}.foot-contact,.foot-grid ul.foot-meta{max-width:none}.site-footer{padding-block:44px 28px}}
 @media (max-width:420px){.remind-row{flex-direction:column}}
 
 /* ---------- WhatsApp and phone action bar ---------- */
