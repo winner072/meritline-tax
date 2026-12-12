@@ -608,7 +608,13 @@ p:has(> .btn ~ .btn){display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .cs-direct p{margin:0 0 6px;font-size:17px}
 .cs-direct .cs-h{font-weight:700;margin-bottom:8px}
 .cs-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px!important}
-.upload-btn{margin-top:12px}
+.upload-btn{display:flex;align-items:center;gap:14px;margin-top:16px;padding:14px 18px;border:2px solid var(--blue);border-radius:6px;background:var(--wash);color:var(--ink);text-decoration:none;max-width:460px}
+.upload-btn[hidden]{display:none}
+.upload-btn:hover{background:#DCE8FC}
+.upload-btn svg{width:26px;height:26px;flex:none;color:var(--blue)}
+.upload-btn span{display:grid;gap:2px;line-height:1.3}
+.upload-btn b{font-size:17px;color:var(--blue-ink)}
+.upload-btn small{font-size:14px;color:var(--ink-2)}
 .details{display:grid;gap:12px}
 .detail{display:grid;gap:2px;padding:14px 0;border-top:1px solid var(--line)}
 .detail .lbl{font-size:15px;font-weight:700;color:var(--ink-2)}
