@@ -66,6 +66,12 @@ try { if (!sessionStorage.getItem("mt_land")) sessionStorage.setItem("mt_land", 
     else if (k === "phone" && SETTINGS.whatsapp) el.innerHTML = `<a href="https://wa.me/${SETTINGS.whatsapp.replace(/\D/g, "")}" target="_blank" rel="noopener">${esc(v)}</a>`;
     else el.textContent = v;
   });
+  document.querySelectorAll("[data-contact-btn]").forEach(a => {
+    const k = a.dataset.contactBtn, v = map[k], b = a.querySelector("b"); if (!v || !b) return;
+    if (k === "email") a.href = "mailto:" + v;
+    else if (k === "phone" && SETTINGS.whatsapp) a.href = "https://wa.me/" + SETTINGS.whatsapp.replace(/\D/g, "");
+    b.textContent = v;
+  });
   if (SETTINGS.linkedin) document.querySelectorAll("[data-linkedin]").forEach(el => { el.classList.remove("fill"); el.innerHTML = `<a href="${esc(SETTINGS.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>`; });
   if (SETTINGS.whatsapp) {
     const link = "https://wa.me/" + SETTINGS.whatsapp.replace(/\D/g, "");
