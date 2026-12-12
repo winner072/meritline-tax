@@ -12,7 +12,7 @@ const SETTINGS = {
   bookingUrl: "https://calendly.com/winnermwn/30min",     // your Calendly (or similar) link for the free 20-minute call
   analyticsId: "G-T31R5VJ5VD",   // your Google Analytics measurement ID (leave empty to switch analytics off)
   plausibleSrc: "https://plausible.io/js/pa-RPxzdOBj1_tMPM9G2dBQa.js",   // your Plausible script address (leave empty to switch Plausible off)
-  uploadUrl: "",      // your secure document upload / client portal link
+  uploadUrl: "https://www.dropbox.com/request/uraulibjanmdn135r8j7",      // your secure document upload / client portal link
   ptin: "",           // your PTIN once issued, e.g. "P01234567"
   ptinName: "",       // name of the person the PTIN belongs to, e.g. "Jane Doe"
   payments: "",       // e.g. "Card, bank transfer, or Wise"
