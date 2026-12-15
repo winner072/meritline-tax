@@ -1,0 +1,77 @@
+name: Publish scheduled posts
+
+# How it works
+# - Files waiting to be published sit in the _scheduled folder, named
+#   DATE__path, for example:
+#     2026-12-16__blog__bookkeeping-for-foreign-owned-llc.html  ->  blog/bookkeeping-for-foreign-owned-llc.html
+#     2026-12-16__blog.html                                     ->  blog.html
+#     2026-12-16__sitemap.xml                                   ->  sitemap.xml
+#   ("__" stands for a folder separator.)
+# - Every day at 06:00 GMT this workflow moves every file whose date is today
+#   or earlier into its place on the website, saves the change, and asks
+#   GitHub Pages to rebuild the site.
+# - The _scheduled folder is never shown on the website: GitHub Pages skips
+#   folders whose names start with "_". Do not add a .nojekyll file.
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # every day at 06:00 GMT (7:00 AM in Nigeria)
+  workflow_dispatch:       # adds a "Run workflow" button for a manual run
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: publish-scheduled
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the website files
+        uses: actions/checkout@v4
+
+      - name: Move files that are due into the website
+        id: move
+        shell: bash
+        run: |
+          set -euo pipefail
+          today=$(date -u +%F)
+          count=0
+          shopt -s nullglob
+          for f in _scheduled/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]__*; do
+            name=$(basename "$f")
+            day=${name:0:10}
+            if [[ "$day" > "$today" ]]; then
+              echo "Waiting: $name (due $day)"
+              continue
+            fi
+            target=${name:12}
+            target=${target//__//}
+            dir=$(dirname "$target")
+            [ "$dir" != "." ] && mkdir -p "$dir"
+            git mv -f "$f" "$target"
+            echo "Published: $target (scheduled for $day)"
+            count=$((count+1))
+          done
+          echo "Files published today: $count"
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+
+      - name: Save the change
+        if: steps.move.outputs.count != '0'
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish scheduled posts for $(date -u +%F)"
+          git push
+
+      - name: Ask GitHub Pages to rebuild the website
+        if: steps.move.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" \
+            || echo "Rebuild request was not accepted; the saved change normally starts the rebuild by itself."
