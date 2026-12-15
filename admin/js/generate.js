@@ -651,7 +651,7 @@ export function assertCanonicalBody(html) {
 
 // ---------- Shell (layout copied from a reference guide) ----------
 
-const ASIDE_CALL_RE = /^( {8}<div class="aside-box"><h3>Free <span class="nw">20-minute<\/span> call<\/h3><p>)(.*?)(<\/p>.*)$/;
+const ASIDE_CALL_RE = /^( {8}<div class="aside-box"><h3>Free <span class="nw">10-minute<\/span> call<\/h3><p>)(.*?)(<\/p>.*)$/;
 const CTA_RE = /\n( {8}<div class="art-cta">\n {10}<h2>)(.*?)(<\/h2>\n {10}<p>)(.*?)( Email <strong class="cta-contact">.*?<\/p>\n {10}<p>.*?<\/p>\n {8}<\/div>\n)/;
 
 const HEAD_TAGS = [
