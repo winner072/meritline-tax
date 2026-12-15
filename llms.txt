@@ -35,8 +35,8 @@ Last updated: 2026-12-09
 - [Other business returns](https://meritlinetaxservices.com/services.html): Form 1120 (C corporation) from $300; Form 1065 with Schedule K-1 from $300
 - [Individual returns](https://meritlinetaxservices.com/services.html): Form 1040 from $150
 - [LLC formation](https://meritlinetaxservices.com/services.html): from $200 plus state fee; LLC formation with EIN $250 plus state fee; EIN assistance $75
-- [Bookkeeping](https://meritlinetaxservices.com/services.html): from $125 per month
-- [Consultations](https://meritlinetaxservices.com/services.html#consultations): free 20-minute introductory call; paid consultations from $30
+- [Bookkeeping](https://meritlinetaxservices.com/services.html): from $50 per month (no business activity), from $125 per month with business activity
+- [Consultations](https://meritlinetaxservices.com/services.html#consultations): free 10-minute introductory call; detailed consultation $50 per 30 minutes
 - [Full pricing](https://meritlinetaxservices.com/pricing.html)
 
 State fees, government fees and any tax owed are paid separately.
