@@ -9,7 +9,7 @@ const SETTINGS = {
   whatsapp: "447520659818",       // same number, digits only with country code, e.g. "447520659818"
   hours: "Mon–Sat, 7 AM–6 PM GMT",   // your business hours, shown on every page
   formEndpoint: "https://formspree.io/f/mrpeyvzn",   // your Formspree form URL, e.g. "https://formspree.io/f/mrpeyvzn"
-  bookingUrl: "https://calendly.com/winnermwn/30min",     // your Calendly (or similar) link for the free 20-minute call
+  bookingUrl: "https://calendly.com/winnermwn/30min",     // your Calendly (or similar) link for the free 10-minute call
   analyticsId: "G-T31R5VJ5VD",   // your Google Analytics measurement ID (leave empty to switch analytics off)
   plausibleSrc: "https://plausible.io/js/pa-RPxzdOBj1_tMPM9G2dBQa.js",   // your Plausible script address (leave empty to switch Plausible off)
   uploadUrl: "https://www.dropbox.com/request/uraulibjanmdn135r8j7",      // your secure document upload / client portal link
@@ -222,43 +222,19 @@ const PRICES = {
   ]
  },
  "Consultations": {
-  "desc": "Start with a free 20-minute call. Longer, focused sessions are available when you need detailed guidance before you file or form.",
+  "desc": "Start with a free 10-minute call to tell us your problem. When you need detailed advice, book a 30-minute consultation for $50.",
   "rows": [
    [
-    "20-Minute Introductory Call",
+    "10-Minute Introductory Call",
     "Free",
     1,
-    "We listen to your situation, tell you which filings apply, and give you a quote. No detailed tax advice on this call."
+    "Tell us your problem. We confirm which filings apply and give you a quote. No detailed tax advice on this call."
    ],
    [
     "30-Minute Consultation",
-    "$30",
-    "",
-    "A paid advice session. Bring your own questions and get detailed answers about your U.S. tax position."
-   ],
-   [
-    "LLC Tax Consultation",
-    "$30",
-    "",
-    "How your LLC is taxed and what it must file each year."
-   ],
-   [
-    "Business Tax Consultation",
-    "$30",
-    "",
-    "Business returns, deductions, and deadlines."
-   ],
-   [
-    "Business Structure Consultation",
     "$50",
     "",
-    "Choosing between an LLC, partnership, or corporation."
-   ],
-   [
-    "International Tax Consultation",
-    "$50",
-    "",
-    "Foreign ownership, Form 5472, FBAR, and cross-border questions."
+    "A detailed advice session with our tax team and Managing Director. Bring your questions on LLC tax, Form 5472, FBAR, business returns or business structure."
    ]
   ]
  },
@@ -323,6 +299,12 @@ const PRICES = {
    [
     "Complex 1040",
     "From $250"
+   ],
+   [
+    "Form 1040-NR (Nonresident)",
+    "Custom quote",
+    "",
+    "For nonresidents with U.S. income. Priced on your U.S. income sources, after a free review."
    ],
    [
     "State Individual Return",
@@ -394,8 +376,16 @@ const PRICES = {
   ],
   "rows": [
    [
+    "No-Activity Bookkeeping",
+    "From $50/month",
+    "",
+    "For companies with no business activity that only need their expenses and owner transactions recorded."
+   ],
+   [
     "Starter Bookkeeping",
-    "From $125/month"
+    "From $125/month",
+    "",
+    "For companies with low business activity."
    ],
    [
     "Growth Bookkeeping",
@@ -421,7 +411,7 @@ const PRICES = {
  }
 };
 
-const SERVICE_FOR_TAB = {"Foreign-Owned (5472/1120)": "Form 5472 + Pro Forma 1120 (foreign-owned U.S. business)", "State Filings": "State filing or annual report", "Late Filings & IRS": "Late filing or IRS notice", "Consultations": "Consultation", "Business Tax": "Business tax return (1120 / 1065)", "Individual Tax": "Individual tax return (1040)", "LLC & Formation": "LLC formation / EIN", "Bookkeeping": "Bookkeeping (QuickBooks / Xero / Excel)"};
+const SERVICE_FOR_TAB = {"Foreign-Owned (5472/1120)": "Form 5472 + Pro Forma 1120 (foreign-owned U.S. business)", "State Filings": "State filing or annual report", "Late Filings & IRS": "Late filing or IRS notice", "Consultations": "Consultation", "Business Tax": "Business tax return (1120 / 1065)", "Individual Tax": "Individual tax return (1040 / 1040-NR)", "LLC & Formation": "LLC formation / EIN", "Bookkeeping": "Bookkeeping (QuickBooks / Xero / Excel)"};
 const SLUGS = {"foreign-owned": "Foreign-Owned (5472/1120)", "state-filings": "State Filings", "late-filings": "Late Filings & IRS", "consultations": "Consultations", "business-tax": "Business Tax", "individual-tax": "Individual Tax", "llc-formation": "LLC & Formation", "bookkeeping": "Bookkeeping"};
 const MORE_TABS = ["Business Tax", "Individual Tax", "LLC & Formation", "Bookkeeping"];
 
