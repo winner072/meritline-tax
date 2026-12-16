@@ -2,7 +2,7 @@
 
 > Meritline Tax Services is an online U.S. tax compliance service for people outside the United States who own a U.S. LLC. It prepares and files Form 5472 with the pro forma Form 1120 for foreign-owned single-member LLCs, state annual reports and state tax returns, Form 7004 extensions, FBAR (FinCEN Form 114), and catch-up filings with reasonable cause statements for missed years. Clients in any country are served fully online by email and WhatsApp, with a fixed written quote before any work begins.
 
-Last updated: 2026-12-09
+Last updated: 2026-12-16
 
 ## Business facts
 
@@ -55,6 +55,7 @@ State fees, government fees and any tax owed are paid separately.
 - [Form 5472 and Pro Forma 1120: Guides for Foreign-Owned U.S. LLCs](https://meritlinetaxservices.com/blog/topic-form-5472.html)
 - [Form 5472 Deadline and Extension Guides for Foreign-Owned LLCs](https://meritlinetaxservices.com/blog/topic-deadlines-and-extensions.html)
 - [Form 5472 Penalties and Late Filing: How to Catch Up and Request Relief](https://meritlinetaxservices.com/blog/topic-penalties-and-late-filing.html)
+- [Banking, Payments and Bookkeeping Guides for Foreign-Owned U.S. LLCs](https://meritlinetaxservices.com/blog/topic-banking-payments-and-bookkeeping.html)
 
 ## Core guides
 
@@ -77,6 +78,7 @@ State fees, government fees and any tax owed are paid separately.
 - [How Much Does Form 5472 Cost? Prices for Foreign-Owned LLCs](https://meritlinetaxservices.com/blog/how-much-does-form-5472-cost.html): Form 5472 filing prices for foreign-owned LLCs: from $200 with no activity, from $250 with activity. Pro forma 1120 included. Fixed written quote first
 - [Hiring a Form 5472 Preparer: 8 Questions to Ask First](https://meritlinetaxservices.com/blog/how-to-choose-form-5472-preparer.html): Hiring a Form 5472 preparer? Ask these eight questions about credentials, fees, proof of filing, and IRS letters before you pay, with red flags to avoid
 - [Form 5472 vs Form 1040-NR: Which One Does a Foreign LLC Owner Actually File?](https://meritlinetaxservices.com/blog/form-5472-vs-form-1040-nr.html): Form 5472 is for your LLC. Form 1040-NR is your personal return. Learn which one a foreign owner of a U.S. LLC files, and when you may need both
+- [Bookkeeping for Foreign-Owned U.S. LLCs: What to Track, Which Tools to Use, and What It Costs](https://meritlinetaxservices.com/blog/bookkeeping-for-foreign-owned-llc.html): What a foreign-owned U.S. LLC must record, the $25,000 IRS record-keeping penalty, simple tools, a monthly routine, and what bookkeeping costs
 
 ## Guides by country of residence
 
