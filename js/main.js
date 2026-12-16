@@ -15,8 +15,9 @@ const SETTINGS = {
   uploadUrl: "https://www.dropbox.com/request/uraulibjanmdn135r8j7",      // your secure document upload / client portal link
   ptin: "",           // your PTIN once issued, e.g. "P01234567"
   ptinName: "",       // name of the person the PTIN belongs to, e.g. "Jane Doe"
-  authorBio: "Meritline Tax Services prepares Form 5472, pro forma 1120, state and catch-up filings for foreign-owned U.S. LLCs.",   // short text under the author on every blog post
-  representation: "IRS representation is handled by an Enrolled Agent listed in the IRS Directory of Federal Tax Return Preparers.",   // shown under the author on every blog post (leave empty to hide)
+  authorBio: "We help foreign owners of U.S. LLCs stay compliant with the IRS and the states.",   // short text under the author on every blog post
+  authorServices: [["Form 5472 & Pro Forma 1120", "/form-5472.html"], ["State filings", "/state-filings.html"], ["Catch-up filings", "/late-filings.html"], ["Bookkeeping", "/bookkeeping.html"]],   // service tags under the author
+  representation: "Your filings and any IRS representation are handled by an Enrolled Agent, verifiable in the IRS Directory of Federal Tax Return Preparers.",   // shown under the author on every blog post (leave empty to hide)
   payments: "",       // e.g. "Card, bank transfer, or Wise"
   team: [             // more team members. Put each photo in the images folder.
     // { name: "Jane Doe, CPA", role: "Reviewing CPA (Ohio)", photo: "images/jane.jpg" }
@@ -43,7 +44,22 @@ try { if (!sessionStorage.getItem("mt_land")) sessionStorage.setItem("mt_land", 
   if (SETTINGS.bookingUrl) document.querySelectorAll("[data-book]").forEach(a => { a.href = SETTINGS.bookingUrl; a.target = "_blank"; a.rel = "noopener"; a.removeAttribute("data-service"); });
   if (SETTINGS.uploadUrl) document.querySelectorAll("[data-upload]").forEach(a => { a.href = SETTINGS.uploadUrl; a.hidden = false; });
   if (SETTINGS.ptin) document.querySelectorAll("[data-ptin]").forEach(el => { el.textContent = SETTINGS.ptinName ? "Returns prepared by " + SETTINGS.ptinName + ", PTIN " + SETTINGS.ptin : "Tax preparer PTIN " + SETTINGS.ptin; el.hidden = false; });
-  document.querySelectorAll(".author-box > div").forEach(d => { const bio = [...d.querySelectorAll("p")].filter(p => !p.classList.contains("ab-name") && !p.classList.contains("ab-role") && !p.classList.contains("ab-rep")).pop(); if (bio && SETTINGS.authorBio) { bio.textContent = SETTINGS.authorBio; bio.style.fontWeight = "600"; } if (SETTINGS.representation && !d.querySelector(".ab-rep")) { const p = document.createElement("p"); p.className = "ab-rep"; p.style.fontWeight = "600"; p.textContent = SETTINGS.representation; (bio || d.lastElementChild).after(p); } });
+  document.querySelectorAll(".author-box > div").forEach(d => {
+    if (d.querySelector(".ab-rep")) return;
+    const bio = [...d.querySelectorAll("p")].filter(p => !p.classList.contains("ab-name") && !p.classList.contains("ab-role")).pop();
+    if (bio && SETTINGS.authorBio) { bio.textContent = SETTINGS.authorBio; bio.style.fontWeight = "400"; bio.style.marginBottom = ".7em"; }
+    let last = bio || d.lastElementChild;
+    if (SETTINGS.authorServices && SETTINGS.authorServices.length) {
+      const tags = document.createElement("div"); tags.className = "ab-tags"; tags.style.cssText = "display:flex;flex-wrap:wrap;gap:.45em;margin:0 0 .9em";
+      SETTINGS.authorServices.forEach(([label, href]) => { const a = document.createElement("a"); a.href = href; a.textContent = label; a.style.cssText = "display:inline-block;padding:.35em .85em;border-radius:999px;background:var(--wash,#EAF1FD);color:var(--blue-ink,#0B4FBF);font-weight:600;font-size:.86em;line-height:1.3;text-decoration:none;border:1px solid rgba(15,91,216,.18)"; tags.appendChild(a); });
+      last.after(tags); last = tags;
+    }
+    if (SETTINGS.representation) {
+      const p = document.createElement("p"); p.className = "ab-rep"; p.style.cssText = "display:flex;gap:.55em;align-items:flex-start;margin:0;padding:.65em .85em;border-radius:10px;background:#EEF7F1;border-left:3px solid var(--wa,#0F7B3C);font-size:.9em;line-height:1.5;color:var(--ink,#0B1220)";
+      p.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F7B3C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:.15em"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span></span>';
+      p.querySelector("span").textContent = SETTINGS.representation; last.after(p);
+    }
+  });
   if (SETTINGS.payments) document.querySelectorAll("[data-payments]").forEach(el => { el.querySelector("b").textContent = SETTINGS.payments; el.hidden = false; });
   const rv = $("reviews");
   if (rv && SETTINGS.reviews && SETTINGS.reviews.length) {
