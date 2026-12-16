@@ -797,3 +797,10 @@ section.hero:has(+ section.receive){padding-bottom:36px}
 #reviews.rv-one{padding-top:32px;padding-bottom:20px}
 #reviews.rv-one + section{padding-top:20px}section:has(+ #reviews.rv-one){padding-bottom:24px}
 @media (max-width:600px){#reviews.rv-one{padding-top:24px;padding-bottom:12px}#reviews.rv-one + section{padding-top:12px}section:has(+ #reviews.rv-one){padding-bottom:16px}}
+/* Homepage hero: subtitle and penalty notice (17 Dec 2026) */
+.hero .h1-sub{color:var(--blue-ink);padding-left:14px;border-left:4px solid var(--blue)}
+.hero-alert{display:flex;gap:12px;align-items:flex-start;margin-top:20px;padding:14px 18px;max-width:620px;border-radius:12px;background:var(--red-wash);border-left:4px solid var(--red);color:var(--ink);font-size:17px;line-height:1.5}
+.hero-alert svg{flex:none;width:22px;height:22px;margin-top:1px;color:var(--red)}
+.hero-alert b{color:var(--red);font-weight:800}
+.hero-alert a{font-weight:700;white-space:nowrap;margin-left:4px}
+@media (max-width:600px){.hero-alert{font-size:16px;padding:12px 14px}}
