@@ -804,3 +804,13 @@ section.hero:has(+ section.receive){padding-bottom:36px}
 .hero-alert b{color:var(--red);font-weight:800}
 .hero-alert a{font-weight:700;white-space:nowrap;margin-left:4px}
 @media (max-width:600px){.hero-alert{font-size:16px;padding:12px 14px}}
+/* Homepage hero: founders badge (17 Dec 2026) */
+.hero-badge{margin-top:20px;max-width:620px;padding:14px 18px;border-radius:12px;background:var(--wash);border:1px solid #B5D4F4}
+.hero-badge p{margin:0}
+.hb-title{display:flex;align-items:flex-start;gap:10px;font-size:18px;font-weight:800;line-height:1.35;color:var(--blue-ink)}
+.hb-title svg{flex:none;width:22px;height:22px;margin-top:1px}
+.hb-sub{margin-top:4px!important;padding-left:32px;font-size:16px;color:var(--ink)}
+.hb-ticks{display:flex;flex-wrap:wrap;gap:6px 20px;margin:10px 0 0;padding:0 0 0 32px;list-style:none;font-size:15px;font-weight:600;color:var(--ink)}
+.hb-ticks li{display:inline-flex;align-items:center;gap:7px;margin:0}
+.hb-ticks svg{width:18px;height:18px;color:var(--wa)}
+@media (max-width:600px){.hero-badge{padding:12px 14px}.hb-title{font-size:16px}.hb-sub,.hb-ticks{padding-left:32px;font-size:14px}}
