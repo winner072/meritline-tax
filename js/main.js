@@ -15,7 +15,8 @@ const SETTINGS = {
   uploadUrl: "https://www.dropbox.com/request/uraulibjanmdn135r8j7",      // your secure document upload / client portal link
   ptin: "",           // your PTIN once issued, e.g. "P01234567"
   ptinName: "",       // name of the person the PTIN belongs to, e.g. "Jane Doe"
-  representation: "IRS representation is handled by an Enrolled Agent we work with, listed in the IRS Directory of Federal Tax Return Preparers.",   // shown under the author on every blog post (leave empty to hide)
+  authorBio: "Meritline Tax Services prepares Form 5472, pro forma 1120, state and catch-up filings for foreign-owned U.S. LLCs.",   // short text under the author on every blog post
+  representation: "IRS representation is handled by an Enrolled Agent listed in the IRS Directory of Federal Tax Return Preparers.",   // shown under the author on every blog post (leave empty to hide)
   payments: "",       // e.g. "Card, bank transfer, or Wise"
   team: [             // more team members. Put each photo in the images folder.
     // { name: "Jane Doe, CPA", role: "Reviewing CPA (Ohio)", photo: "images/jane.jpg" }
@@ -42,7 +43,7 @@ try { if (!sessionStorage.getItem("mt_land")) sessionStorage.setItem("mt_land", 
   if (SETTINGS.bookingUrl) document.querySelectorAll("[data-book]").forEach(a => { a.href = SETTINGS.bookingUrl; a.target = "_blank"; a.rel = "noopener"; a.removeAttribute("data-service"); });
   if (SETTINGS.uploadUrl) document.querySelectorAll("[data-upload]").forEach(a => { a.href = SETTINGS.uploadUrl; a.hidden = false; });
   if (SETTINGS.ptin) document.querySelectorAll("[data-ptin]").forEach(el => { el.textContent = SETTINGS.ptinName ? "Returns prepared by " + SETTINGS.ptinName + ", PTIN " + SETTINGS.ptin : "Tax preparer PTIN " + SETTINGS.ptin; el.hidden = false; });
-  if (SETTINGS.representation) document.querySelectorAll(".author-box > div").forEach(d => { if (d.querySelector(".ab-rep")) return; const p = document.createElement("p"); p.className = "ab-rep"; p.style.marginTop = ".6em"; p.style.fontWeight = "600"; p.textContent = SETTINGS.representation; const ps = d.querySelectorAll("p"); ps.length ? ps[ps.length - 1].after(p) : d.appendChild(p); });
+  document.querySelectorAll(".author-box > div").forEach(d => { const bio = [...d.querySelectorAll("p")].filter(p => !p.classList.contains("ab-name") && !p.classList.contains("ab-role") && !p.classList.contains("ab-rep")).pop(); if (bio && SETTINGS.authorBio) { bio.textContent = SETTINGS.authorBio; bio.style.fontWeight = "600"; } if (SETTINGS.representation && !d.querySelector(".ab-rep")) { const p = document.createElement("p"); p.className = "ab-rep"; p.style.fontWeight = "600"; p.textContent = SETTINGS.representation; (bio || d.lastElementChild).after(p); } });
   if (SETTINGS.payments) document.querySelectorAll("[data-payments]").forEach(el => { el.querySelector("b").textContent = SETTINGS.payments; el.hidden = false; });
   const rv = $("reviews");
   if (rv && SETTINGS.reviews && SETTINGS.reviews.length) {
