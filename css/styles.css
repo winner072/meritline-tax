@@ -789,3 +789,7 @@ p:has(> .btn ~ .btn){display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .art-meta a{padding-block:3px}
 @media (max-width:900px){.contact-grid .intake{order:-1}}
 @media (max-width:700px){html{scroll-padding-bottom:80px}}
+/* Tighter spacing around the single review (17 Dec 2026) */
+#reviews.rv-one{padding-top:32px;padding-bottom:20px}
+#reviews.rv-one + section{padding-top:20px}section:has(+ #reviews.rv-one){padding-bottom:24px}
+@media (max-width:600px){#reviews.rv-one{padding-top:24px;padding-bottom:12px}#reviews.rv-one + section{padding-top:12px}section:has(+ #reviews.rv-one){padding-bottom:16px}}
