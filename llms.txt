@@ -2,7 +2,7 @@
 
 > Meritline Tax Services is an online U.S. tax compliance service for people outside the United States who own a U.S. LLC. It prepares and files Form 5472 with the pro forma Form 1120 for foreign-owned single-member LLCs, state annual reports and state tax returns, Form 7004 extensions, FBAR (FinCEN Form 114), and catch-up filings with reasonable cause statements for missed years. Clients in any country are served fully online by email and WhatsApp, with a fixed written quote before any work begins.
 
-Last updated: 2026-12-20
+Last updated: 2026-12-22
 
 ## Business facts
 
@@ -81,6 +81,7 @@ State fees, government fees and any tax owed are paid separately.
 - [Bookkeeping for Foreign-Owned U.S. LLCs: What to Track, Which Tools to Use, and What It Costs](https://meritlinetaxservices.com/blog/bookkeeping-for-foreign-owned-llc.html): What a foreign-owned U.S. LLC must record, the $25,000 IRS record-keeping penalty, simple tools, a monthly routine, and what bookkeeping costs
 - [Got an IRS CP15 Notice for Form 5472? What It Means and What to Do](https://meritlinetaxservices.com/blog/irs-cp15-notice-form-5472.html): Received an IRS CP15 or CP215 penalty notice for Form 5472? What it means, why first-time abatement does not apply, and the steps to request relief
 - [How to Open a U.S. Bank Account for a Non-Resident LLC](https://meritlinetaxservices.com/blog/us-bank-account-for-non-resident-llc.html): How a non-resident owner opens a U.S. business account for an LLC: your options, the documents to prepare, why applications fail, and the tax side
+- [How Foreign LLC Owners Get Paid: Stripe, PayPal, Payoneer and Wise Compared](https://meritlinetaxservices.com/blog/how-foreign-llc-owners-get-paid.html): Stripe, PayPal, Payoneer and Wise compared for foreign owners of U.S. LLCs, plus the tax forms platforms ask for and how to record each payment
 
 ## Guides by country of residence
 
