@@ -814,3 +814,5 @@ section.hero:has(+ section.receive){padding-bottom:36px}
 .hb-ticks li{display:inline-flex;align-items:center;gap:7px;margin:0}
 .hb-ticks svg{width:18px;height:18px;color:var(--wa)}
 @media (max-width:600px){.hero-badge{padding:12px 14px}.hb-title{font-size:16px}.hb-sub,.hb-ticks{padding-left:32px;font-size:14px}}
+/* Team: blue credential tag */
+.member .cred{justify-self:start;margin-top:6px;padding:4px 10px;border:1px solid #BCD0EE;border-radius:4px;color:var(--blue-ink);font-weight:600;font-size:14px;line-height:1.4}
