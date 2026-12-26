@@ -51,7 +51,7 @@ State fees, government fees and any tax owed are paid separately.
 
 ## Topic pages
 
-- [U.S. LLC Taxes by Country: Form 5472 and Tax Treaty Guides for Foreign Owners](https://meritlinetaxservices.com/blog/topic-us-llc-taxes-by-country.html): 21 country guides and a table of which countries have a U.S. income tax treaty
+- [U.S. LLC Taxes by Country: Form 5472 and Tax Treaty Guides for Foreign Owners](https://meritlinetaxservices.com/blog/topic-us-llc-taxes-by-country.html): 33 country guides and a table of which countries have a U.S. income tax treaty
 - [Form 5472 and Pro Forma 1120: Guides for Foreign-Owned U.S. LLCs](https://meritlinetaxservices.com/blog/topic-form-5472.html)
 - [Form 5472 Deadline and Extension Guides for Foreign-Owned LLCs](https://meritlinetaxservices.com/blog/topic-deadlines-and-extensions.html)
 - [Form 5472 Penalties and Late Filing: How to Catch Up and Request Relief](https://meritlinetaxservices.com/blog/topic-penalties-and-late-filing.html)
@@ -135,6 +135,18 @@ State fees, government fees and any tax owed are paid separately.
 - [Philippines](https://meritlinetaxservices.com/blog/us-llc-taxes-philippines.html): U.S.–Philippines tax treaty
 - [United Kingdom](https://meritlinetaxservices.com/blog/us-llc-taxes-uk.html): UK–U.S. tax treaty; HMRC generally treats U.S. LLCs as opaque
 - [Canada](https://meritlinetaxservices.com/blog/us-llc-taxes-canada.html): Canada–U.S. tax treaty; the CRA generally treats U.S. LLCs as corporations
+- [Spain](https://meritlinetaxservices.com/blog/us-llc-taxes-spain.html): Spain–U.S. tax treaty; Modelo 720 for assets abroad; Spanish treatment of single-owner LLCs depends on the facts
+- [China](https://meritlinetaxservices.com/blog/us-llc-taxes-china.html): China–U.S. tax treaty (mainland China); Amazon sellers with U.S. stock; foreign exchange records
+- [Italy](https://meritlinetaxservices.com/blog/us-llc-taxes-italy.html): Italy–U.S. tax treaty; Quadro RW reporting of foreign assets; codice fiscale on Form 5472
+- [South Korea](https://meritlinetaxservices.com/blog/us-llc-taxes-south-korea.html): Korea–U.S. tax treaty; Korean foreign financial account reporting in June
+- [France](https://meritlinetaxservices.com/blog/us-llc-taxes-france.html): France–U.S. tax treaty; foreign accounts declared on French Form 3916
+- [Netherlands](https://meritlinetaxservices.com/blog/us-llc-taxes-netherlands.html): Netherlands–U.S. tax treaty; the Dutch list of foreign legal forms compares a Delaware LLC with an NV or BV
+- [Japan](https://meritlinetaxservices.com/blog/us-llc-taxes-japan.html): Japan–U.S. tax treaty; Japan generally views a U.S. LLC as a foreign corporation; overseas asset report
+- [Portugal](https://meritlinetaxservices.com/blog/us-llc-taxes-portugal.html): Portugal–U.S. tax treaty; Anexo J for foreign income and accounts; notes for expats in Portugal
+- [Hong Kong](https://meritlinetaxservices.com/blog/us-llc-taxes-hong-kong.html): no U.S. income tax treaty; the China treaty does not cover Hong Kong; territorial tax system
+- [Singapore](https://meritlinetaxservices.com/blog/us-llc-taxes-singapore.html): no U.S. income tax treaty; IRAS treatment of overseas income; NRIC or FIN on Form 5472
+- [Argentina](https://meritlinetaxservices.com/blog/us-llc-taxes-argentina.html): no U.S. income tax treaty; ARCA and foreign-source income; CUIT or CUIL on Form 5472
+- [Colombia](https://meritlinetaxservices.com/blog/us-llc-taxes-colombia.html): no U.S. income tax treaty; DIAN declaration of assets abroad (Form 160); NIT on Form 5472
 - [Australia](https://meritlinetaxservices.com/blog/us-llc-taxes-australia.html): Australia–U.S. tax treaty; Australia applies its own rules to classify foreign entities
 - [Germany](https://meritlinetaxservices.com/blog/us-llc-taxes-germany.html): Germany–U.S. tax treaty; Germany classifies each U.S. LLC by comparison with German legal forms
 - [Israel](https://meritlinetaxservices.com/blog/us-llc-taxes-israel.html): Israel–U.S. tax treaty; Israel applies its own rules to classify foreign entities
