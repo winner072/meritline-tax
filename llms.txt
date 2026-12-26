@@ -2,7 +2,7 @@
 
 > Meritline Tax Services is an online U.S. tax compliance service for people outside the United States who own a U.S. LLC. It prepares and files Form 5472 with the pro forma Form 1120 for foreign-owned single-member LLCs, state annual reports and state tax returns, Form 7004 extensions, FBAR (FinCEN Form 114), and catch-up filings with reasonable cause statements for missed years. Clients in any country are served fully online by email and WhatsApp, with a fixed written quote before any work begins.
 
-Last updated: 2026-12-24
+Last updated: 2026-12-26
 
 ## Business facts
 
@@ -56,6 +56,7 @@ State fees, government fees and any tax owed are paid separately.
 - [Form 5472 Deadline and Extension Guides for Foreign-Owned LLCs](https://meritlinetaxservices.com/blog/topic-deadlines-and-extensions.html)
 - [Form 5472 Penalties and Late Filing: How to Catch Up and Request Relief](https://meritlinetaxservices.com/blog/topic-penalties-and-late-filing.html)
 - [Banking, Payments and Bookkeeping Guides for Foreign-Owned U.S. LLCs](https://meritlinetaxservices.com/blog/topic-banking-payments-and-bookkeeping.html)
+- [IRS Forms and Notices Explained for Foreign-Owned U.S. LLCs](https://meritlinetaxservices.com/blog/topic-irs-forms-and-notices.html)
 
 ## Core guides
 
@@ -83,6 +84,7 @@ State fees, government fees and any tax owed are paid separately.
 - [How to Open a U.S. Bank Account for a Non-Resident LLC](https://meritlinetaxservices.com/blog/us-bank-account-for-non-resident-llc.html): How a non-resident owner opens a U.S. business account for an LLC: your options, the documents to prepare, why applications fail, and the tax side
 - [How Foreign LLC Owners Get Paid: Stripe, PayPal, Payoneer and Wise Compared](https://meritlinetaxservices.com/blog/how-foreign-llc-owners-get-paid.html): Stripe, PayPal, Payoneer and Wise compared for foreign owners of U.S. LLCs, plus the tax forms platforms ask for and how to record each payment
 - [Form 5472 for Amazon FBA, Shopify and E-commerce Sellers](https://meritlinetaxservices.com/blog/form-5472-amazon-fba-ecommerce-sellers.html): Foreign-owned LLC selling on Amazon or Shopify? Form 5472 rules, when U.S. warehouses create U.S. income tax, sales tax basics, and records to keep
+- [Form 1099-NEC, 1099-K and 1099-MISC: What Foreign-Owned LLCs Must Know](https://meritlinetaxservices.com/blog/form-1099-foreign-owned-llc.html): When a foreign-owned U.S. LLC must file Form 1099-NEC, the new $2,000 threshold for 2026, foreign contractors, Form 1099-K, and the January 31 deadline
 
 ## Guides by country of residence
 
