@@ -2,7 +2,7 @@
 
 > Meritline Tax Services is an online U.S. tax compliance service for people outside the United States who own a U.S. LLC. It prepares and files Form 5472 with the pro forma Form 1120 for foreign-owned single-member LLCs, state annual reports and state tax returns, Form 7004 extensions, FBAR (FinCEN Form 114), and catch-up filings with reasonable cause statements for missed years. Clients in any country are served fully online by email and WhatsApp, with a fixed written quote before any work begins.
 
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 ## Business facts
 
@@ -51,7 +51,7 @@ State fees, government fees and any tax owed are paid separately.
 
 ## Topic pages
 
-- [U.S. LLC Taxes by Country: Form 5472 and Tax Treaty Guides for Foreign Owners](https://meritlinetaxservices.com/blog/topic-us-llc-taxes-by-country.html): 14 country guides and a table of which countries have a U.S. income tax treaty
+- [U.S. LLC Taxes by Country: Form 5472 and Tax Treaty Guides for Foreign Owners](https://meritlinetaxservices.com/blog/topic-us-llc-taxes-by-country.html): 15 country guides and a table of which countries have a U.S. income tax treaty
 - [Form 5472 and Pro Forma 1120: Guides for Foreign-Owned U.S. LLCs](https://meritlinetaxservices.com/blog/topic-form-5472.html)
 - [Form 5472 Deadline and Extension Guides for Foreign-Owned LLCs](https://meritlinetaxservices.com/blog/topic-deadlines-and-extensions.html)
 - [Form 5472 Penalties and Late Filing: How to Catch Up and Request Relief](https://meritlinetaxservices.com/blog/topic-penalties-and-late-filing.html)
@@ -103,6 +103,7 @@ State fees, government fees and any tax owed are paid separately.
 - [Pakistan](https://meritlinetaxservices.com/blog/us-llc-taxes-pakistan.html): U.S.–Pakistan tax treaty
 - [Bangladesh](https://meritlinetaxservices.com/blog/us-llc-taxes-bangladesh.html): U.S.–Bangladesh tax treaty
 - [Philippines](https://meritlinetaxservices.com/blog/us-llc-taxes-philippines.html): U.S.–Philippines tax treaty
+- [United Kingdom](https://meritlinetaxservices.com/blog/us-llc-taxes-uk.html): UK–U.S. tax treaty; HMRC generally treats U.S. LLCs as opaque
 
 ## Company
 
