@@ -25,7 +25,8 @@ const SETTINGS = {
   linkedin: "https://www.linkedin.com/in/mmesoma-winner-516109437/",       // your LinkedIn page link, e.g. "https://www.linkedin.com/company/meritline-tax"
   reviewUrl: "",      // your Trustpilot (or other) review page link
   reviews: [          // real client reviews only, with permission. Only text and name are required; title, rating (1-5) and date ("YYYY-MM-DD") are optional. The country is never shown.
-    { title: "Tax services", text: "I had an excellent experience with Mmesoma Winner and Meritline Tax Services. As a non-resident, I wasn't aware of my Wyoming LLC tax filing obligations and had missed the deadline. He and his team explained everything in detail, helped me prepare a late-filing statement to the IRS, and have continued to follow up with me. I highly recommend them for reliable U.S. tax services!", name: "Olivia Mae", rating: 5, date: "2026-12-04" }
+    { title: "Tax services", text: "I had an excellent experience with Mmesoma Winner and Meritline Tax Services. As a non-resident, I wasn't aware of my Wyoming LLC tax filing obligations and had missed the deadline. He and his team explained everything in detail, helped me prepare a late-filing statement to the IRS, and have continued to follow up with me. I highly recommend them for reliable U.S. tax services!", name: "Olivia Mae", rating: 5, date: "2026-12-04" },
+    { title: "Excellent customer experience", text: "Meritline Tax Services provided a smooth and satisfactory experience. The team was efficient, attentive, and professional throughout. Mmesoma Winner demonstrated excellent communication, provided helpful guidance, and ensured everything was handled smoothly. I appreciate the quality of service and would gladly recommend Meritline Tax Services to others.", name: "Vishus", date: "2026-12-30" }
   ]
 };
 /* ===================================================================== */
