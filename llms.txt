@@ -2,7 +2,7 @@
 
 > Meritline Tax Services is an online U.S. tax compliance service for people outside the United States who own a U.S. LLC. It prepares and files Form 5472 with the pro forma Form 1120 for foreign-owned single-member LLCs, state annual reports and state tax returns, Form 7004 extensions, FBAR (FinCEN Form 114), and catch-up filings with reasonable cause statements for missed years. Clients in any country are served fully online by email and WhatsApp, with a fixed written quote before any work begins.
 
-Last updated: 2026-12-30
+Last updated: 2027-01-01
 
 ## Business facts
 
@@ -86,6 +86,7 @@ State fees, government fees and any tax owed are paid separately.
 - [Form 5472 for Amazon FBA, Shopify and E-commerce Sellers](https://meritlinetaxservices.com/blog/form-5472-amazon-fba-ecommerce-sellers.html): Foreign-owned LLC selling on Amazon or Shopify? Form 5472 rules, when U.S. warehouses create U.S. income tax, sales tax basics, and records to keep
 - [Form 1099-NEC, 1099-K and 1099-MISC: What Foreign-Owned LLCs Must Know](https://meritlinetaxservices.com/blog/form-1099-foreign-owned-llc.html): When a foreign-owned U.S. LLC must file Form 1099-NEC, the new $2,000 threshold for 2026, foreign contractors, Form 1099-K, and the January 31 deadline
 - [Form 1120-F vs Pro Forma 1120: Which One Does a Foreign-Owned LLC File?](https://meritlinetaxservices.com/blog/form-1120-f-vs-pro-forma-1120.html): A foreign-owned U.S. LLC files a pro forma Form 1120 with Form 5472, not Form 1120-F. See who files which, when both apply, and how to check your case
+- [W-8BEN vs W-8BEN-E: Which Form to Give Stripe, Upwork, Amazon and U.S. Clients](https://meritlinetaxservices.com/blog/w-8ben-vs-w-8ben-e.html): Foreign owner of a U.S. LLC? Learn when to give Form W-8BEN, W-8BEN-E, W-8ECI or W-9 to Stripe, Upwork, Amazon and U.S. clients, and how to fill it in
 
 ## Guides by country of residence
 
